@@ -3,7 +3,7 @@ tittel: "Vondt i ryggen"
 kortNavn: "Korsrygg"
 kortTekst: "Akutt låsning, kink og langvarige smerter"
 gruppe: rygg
-ingress: "Korsryggsmerter er blant det vanligste vi som kiropraktorer behandler i Fetsund. De fleste blir bra, og vi hjelper deg med undersøkelse, behandling og øvelser underveis."
+ingress: "Korsryggsmerter er blant det vanligste vi som kiropraktorer behandler i Fetsund. Vi tar imot både akutt vondt i ryggen og plager som har vart lenge. Du trenger ikke henvisning, og kan bestille time på nett eller ringe oss."
 seoTittel: "Vondt i ryggen | Kiropraktor ved ryggsmerter, Fetsund"
 beskrivelse: "Vondt i korsryggen? Les om vanlige årsaker, hva du kan gjøre selv, og hvordan kiropraktorene i Fetsund behandler ryggsmerter."
 rekkefolge: 2
