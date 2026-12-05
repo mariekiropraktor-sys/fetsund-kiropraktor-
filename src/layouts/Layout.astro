@@ -6,6 +6,7 @@ import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import CookieSamtykke from "../components/CookieSamtykke.astro";
+import Bestillingsmaling from "../components/Bestillingsmaling.astro";
 import MobilBestill from "../components/MobilBestill.astro";
 // Vercel Web Analytics: teller besøk uten informasjonskapsler (trenger ikke samtykke)
 import Analytics from "@vercel/analytics/astro";
@@ -82,6 +83,7 @@ const jsonLd = {
     <Footer />
     <MobilBestill />
     <CookieSamtykke />
+    <Bestillingsmaling />
     {!ikkeFunnet && <Analytics />}
   </body>
 </html>

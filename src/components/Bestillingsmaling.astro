@@ -1,0 +1,39 @@
+---
+// Teller klikk på «Bestill time» i Vercel Web Analytics, også fra besøkende som ikke
+// har godtatt informasjonskapsler: ingen informasjonskapsler, ingenting lagres på enheten.
+// Hendelsen heter «Bestillingsklikk» og har to opplysninger:
+//   behandler: marie / sara / felles
+//   kilde: annonse (Google Ads), google-gratis (vanlig Google-søk), annen-nettside,
+//          direkte, eller videre-pa-siden (kom fra en annen side her, så kilden er ukjent)
+// Måler klikk til timebestilling, ikke fullførte bestillinger hos Pasientsky.
+import { kalenderMarie, kalenderSara } from "../data/site";
+const kal = { marie: kalenderMarie, sara: kalenderSara };
+---
+
+<script is:inline define:vars={{ kal }}>
+  (function () {
+    function kilde() {
+      var p = new URLSearchParams(window.location.search);
+      if (p.has("gclid") || p.has("gbraid") || p.has("wbraid") || p.has("gad_source")) return "annonse";
+      var ref = document.referrer;
+      if (!ref) return "direkte";
+      var vert = "";
+      try { vert = new URL(ref).hostname; } catch (e) { return "annen-nettside"; }
+      if (vert === window.location.hostname) return "videre-pa-siden";
+      if (/(^|\.)google\.[a-z.]+$/.test(vert)) return "google-gratis";
+      return "annen-nettside";
+    }
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest) return;
+      var a = e.target.closest("a[href]");
+      if (!a) return;
+      var href = a.getAttribute("href") || "";
+      var booking = href.indexOf("pasientsky.no") !== -1 || /^\/bestill\/?(?:[?#]|$)/.test(href);
+      if (!booking) return;
+      var behandler = href.indexOf(kal.marie) !== -1 ? "marie" : href.indexOf(kal.sara) !== -1 ? "sara" : "felles";
+      // Vercel Analytics legger hendelsen i kø hvis skriptet ikke er lastet ennå
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      window.va("event", { name: "Bestillingsklikk", data: { behandler: behandler, kilde: kilde() } });
+    }, true);
+  })();
+</script>
