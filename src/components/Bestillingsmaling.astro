@@ -1,10 +1,12 @@
 ---
 // Teller klikk på «Bestill time» i Vercel Web Analytics, også fra besøkende som ikke
 // har godtatt informasjonskapsler: ingen informasjonskapsler, ingenting lagres på enheten.
-// Hendelsen heter «Bestillingsklikk» og har to opplysninger:
-//   behandler: marie / sara / felles
-//   kilde: annonse (Google Ads), google-gratis (vanlig Google-søk), annen-nettside,
-//          direkte, eller videre-pa-siden (kom fra en annen side her, så kilden er ukjent)
+// Hendelser:
+//   «Bestillingsklikk» (behandler: marie / sara / felles, og kilde)
+//   «Ringeklikk» (telefonnummeret) og «E-postklikk» (e-postadressen), med kilde
+// kilde: annonse (Google Ads), google-maps (lenken i Google Bedriftsprofil, merket utm_source=gbp),
+//        google-gratis (vanlig Google-søk), annen-nettside, direkte,
+//        eller videre-pa-siden (kom fra en annen side her, så kilden er ukjent)
 // Måler klikk til timebestilling, ikke fullførte bestillinger hos Pasientsky.
 import { kalenderMarie, kalenderSara } from "../data/site";
 const kal = { marie: kalenderMarie, sara: kalenderSara };
@@ -15,6 +17,7 @@ const kal = { marie: kalenderMarie, sara: kalenderSara };
     function kilde() {
       var p = new URLSearchParams(window.location.search);
       if (p.has("gclid") || p.has("gbraid") || p.has("wbraid") || p.has("gad_source")) return "annonse";
+      if (p.get("utm_source") === "gbp") return "google-maps";
       var ref = document.referrer;
       if (!ref) return "direkte";
       var vert = "";
@@ -28,12 +31,17 @@ const kal = { marie: kalenderMarie, sara: kalenderSara };
       var a = e.target.closest("a[href]");
       if (!a) return;
       var href = a.getAttribute("href") || "";
+      var send = function (navn, data) {
+        // Vercel Analytics legger hendelsen i kø hvis skriptet ikke er lastet ennå
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+        window.va("event", { name: navn, data: data });
+      };
+      if (href.indexOf("tel:") === 0) return send("Ringeklikk", { kilde: kilde() });
+      if (href.indexOf("mailto:") === 0) return send("E-postklikk", { kilde: kilde() });
       var booking = href.indexOf("pasientsky.no") !== -1 || /^\/bestill\/?(?:[?#]|$)/.test(href);
       if (!booking) return;
       var behandler = href.indexOf(kal.marie) !== -1 ? "marie" : href.indexOf(kal.sara) !== -1 ? "sara" : "felles";
-      // Vercel Analytics legger hendelsen i kø hvis skriptet ikke er lastet ennå
-      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-      window.va("event", { name: "Bestillingsklikk", data: { behandler: behandler, kilde: kilde() } });
+      send("Bestillingsklikk", { behandler: behandler, kilde: kilde() });
     }, true);
   })();
 </script>
