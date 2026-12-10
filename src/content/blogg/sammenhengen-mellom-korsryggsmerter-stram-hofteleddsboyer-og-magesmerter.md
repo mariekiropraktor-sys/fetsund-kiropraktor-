@@ -39,6 +39,21 @@ Heldigvis finnes det tiltak du kan gjøre for å motvirke spenninger og smerter:
 -   **Aktiv livsstil**: Unngå langvarig sitting og vær bevisst på holdningen din for å forhindre at hofteleddsbøyeren blir stram.
 -   **Avspenning og pusteteknikker**: Stressreduksjon gjennom pusteteknikker og avslapningsøvelser kan bidra til å dempe spenninger i både psoas og diafragma.
 
+## Betennelse i hofteleddsbøyeren: vanlige symptomer
+
+En stram hofteleddsbøyer er ikke det samme som en betennelse. Ved overbelastning kan senen eller slimposen (bursaen) foran hofteleddet bli irritert. Det kalles ofte betennelse i hofteleddsbøyeren, eller iliopsoas-tendinopati og iliopsoas-bursitt.
+
+Vanlige symptomer er:
+
+-   Smerter i lysken eller foran på hoften, av og til ned mot fremsiden av låret.
+-   Smerter når du løfter benet, for eksempel i trapper, når du går ut av bilen eller tar på deg sokker.
+-   Ubehag når hoften strekkes bakover, eller når du reiser deg etter å ha sittet lenge.
+-   For noen et klikk eller knepp foran i hoften når benet beveges.
+
+Plagene kommer ofte etter mer løping, sykling, fotball eller annen aktivitet med mange gjentatte hoftebøyninger enn kroppen er vant til. Smerter i lysken kan også ha andre årsaker, som hofteleddet selv eller brokk, så det er lurt å få det undersøkt hvis det ikke går over. Les mer om ulike årsaker på siden om [hoftesmerter](/behandlingsomrade/hoftesmerter/).
+
+**Kontakt lege** hvis du har feber, hvis hoften eller lysken er hoven, rød eller varm, hvis du ikke klarer å stå på benet, hvis smertene kom etter et fall, eller hvis du har sterke magesmerter.
+
 ## Når bør du oppsøke hjelp?
 
 Dersom du opplever vedvarende smerter i korsrygg, lyske eller mage, kan det være lurt å få en vurdering av en kiropraktor. **Kiropraktor Marie Hermansen ved Fetsund Kiropraktorsenter** har bred erfaring med behandling av muskulære ubalanser og kan hjelpe deg med en grundig vurdering og målrettet behandling.
