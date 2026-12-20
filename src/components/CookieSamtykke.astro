@@ -35,6 +35,20 @@ const ads = { ...googleAds, kalenderMarie, kalenderSara };
             try { localStorage.setItem(NOKKEL, v); } catch (e) {}
           }
 
+          // Sletter informasjonskapslene Google-taggen kan ha satt (_gcl_au, _gcl_aw, _ga o.l.)
+          // når den besøkende avviser eller trekker tilbake samtykket.
+          function slettGoogle() {
+            var vert = location.hostname;
+            var domener = ["", vert, "." + vert, "." + vert.replace(/^www\./, "")];
+            document.cookie.split(";").forEach(function (c) {
+              var navn = c.split("=")[0].trim();
+              if (!/^(_gcl|_gac|_ga|_gid)/.test(navn)) return;
+              domener.forEach(function (d) {
+                document.cookie = navn + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
+              });
+            });
+          }
+
           // Laster Google-taggen. Kalles bare etter at den besøkende har godtatt.
           function lastGoogle() {
             if (lastet) return;
@@ -112,7 +126,10 @@ const ads = { ...googleAds, kalenderMarie, kalenderSara };
             lagre(valg);
             skjul();
             if (valg === "ja") lastGoogle();
-            else if (lastet) location.reload(); // trekker tilbake samtykke: last siden uten Google
+            else {
+              slettGoogle();
+              if (lastet) location.reload(); // trekker tilbake samtykke: last siden uten Google
+            }
           });
 
           // «Cookie-innstillinger» i bunnteksten åpner banneret igjen
@@ -123,7 +140,8 @@ const ads = { ...googleAds, kalenderMarie, kalenderSara };
 
           var valgt = les();
           if (valgt === "ja") lastGoogle();
-          else if (valgt !== "nei") vis();
+          else if (valgt === "nei") slettGoogle();
+          else vis();
         })();
       </script>
     </>
