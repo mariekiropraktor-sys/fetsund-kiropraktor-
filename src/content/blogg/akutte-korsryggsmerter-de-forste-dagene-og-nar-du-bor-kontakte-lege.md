@@ -15,7 +15,7 @@ forfatter: "marie"
 
 Det kommer ofte brått. Du bøyer deg for å ta opp en sko, løfter en pose eller våkner en morgen, og plutselig tar det tak i korsryggen. Mange blir redde for at noe har gått i stykker.
 
-I dette innlegget går vi gjennom hva du kan forvente de første dagene, hva en kiropraktor undersøker og behandler, og hvilke signaler som betyr at du bør kontakte øyeblikkelig hjelp. Øvelser og egentrening er viktig, men ikke hovedfokuset i denne artikkelen.
+I dette innlegget går vi gjennom hva du kan forvente de første dagene, hva en kiropraktor undersøker og behandler, og hvilke signaler som betyr at du bør kontakte øyeblikkelig hjelp. Øvelser og egentrening er viktig, men ikke hovedfokuset i denne artikkelen. Mer generelt om [korsryggsmerter](/behandlingsomrade/vondt-i-ryggen/) og hvordan vi behandler dem, finner du på ryggsiden vår.
 
 ## Hvordan en akutt korsrygg ofte utvikler seg
 
