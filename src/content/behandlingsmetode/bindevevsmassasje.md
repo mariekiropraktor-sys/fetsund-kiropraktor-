@@ -9,6 +9,12 @@ bilde: "/bilder/wp/Traksjonsbehandling_web-1.webp"
 oppdatert: 2024-05-23
 ---
 
+## Hva er bindevevsmassasje?
+
+Bindevevsmassasje er manuell behandling av muskler og bindevev (fascia). Hos oss gjøres den oftest med instrumenter i rustfritt stål, såkalt instrumentassistert bløtvevsbehandling (ofte kalt Graston-teknikk). Den brukes ved stramme muskler og stivt bindevev, for eksempel ved nakke- og ryggplager, seneplager, tennisalbue, plantar fasciitt og arrvev, og gjerne sammen med andre behandlinger og øvelser.
+
+Har du Ehlers-Danlos syndrom, må behandlingen tilpasses ekstra nøye. Les mer i innlegget om [Ehlers-Danlos syndrom og bindevevet](/ehlers-danlos-syndrom-og-bindevevsmassasje/).
+
 ## Hva er bindevev?
 
 Våre kiropraktorer på her på Fetsund er veldig opptatt av å se pasienten som en helhet. Derfor inkluderer både [Kiropraktor Sara Nordanger](https://fetsundkiropraktorsara.no/om-sara-nordanger/)  og [Kiropraktor Marie Hermansen](https://fetsundkiropraktormarie.no/om-marie-hermansen/), bindevevsmassasje der det måtte trenges.
