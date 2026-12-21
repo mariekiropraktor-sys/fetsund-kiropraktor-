@@ -28,6 +28,19 @@ Hofteleddsbøyeren består hovedsakelig av psoas major og iliacus, som fester se
 -   **Stress og pustemønstre**: Psoas er tett koblet til diafragma, pustemuskelen vår. Kronisk stress kan føre til økt spenning i psoas, noe som påvirker pustefunksjonen og kan gi symptomer som ubehag i magen.
 -   <figure><img class="wp-image-904" src="/bilder/wp/Iliopsoas-960x674-1.webp" alt="" width="702" height="493"><figcaption>Triggerpunkt fra hofteleddsbøyeren er merket med "x", dette betyr at om man trykker på disse punktene kan man reprodusere smerter som er opplevd i det røde feltet. Kilde: http://www.triggerpoints.net/sites/default/files/Iliopsoas.png</figcaption></figure>
 
+## Stram hofteleddsbøyer: symptomer og triggerpunkter
+
+Vanlige symptomer på en stram hofteleddsbøyer kan være:
+
+-   Stivhet eller stramhet foran i hoften og lysken, særlig når du reiser deg etter å ha sittet lenge.
+-   Verk i korsryggen når du står eller går lenge.
+-   Vanskelig å strekke hoften helt bakover, for eksempel når du tar lange skritt.
+-   Ubehag i lysken eller nederst i magen uten noen tydelig årsak.
+
+Et triggerpunkt er et ømt, stramt punkt i muskelen som kan gi smerte et annet sted enn der punktet sitter. Triggerpunkter i hofteleddsbøyeren gir ofte smerte langs korsryggen på samme side, og foran i lysken og øverst på låret. Muskelen ligger dypt, så den undersøkes gjerne med et rolig trykk på innsiden av bekkenet og ved lysken.
+
+Smerter foran i hoften og i lysken kan også komme fra selve hofteleddet. Les mer på siden om [hoftesmerter](/behandlingsomrade/hoftesmerter/).
+
 ## Hvordan løsne opp en stram hofteleddsbøyer?
 
 Heldigvis finnes det tiltak du kan gjøre for å motvirke spenninger og smerter:
