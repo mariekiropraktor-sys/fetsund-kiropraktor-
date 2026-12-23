@@ -224,7 +224,7 @@ const priserNye: Prisgruppe[] = [
     intro: "Gjelder alle kiropraktorene.",
     timer: [
       { navn: "Førstegangskonsultasjon", pris: "960 kr", tekst: "For nye pasienter, eller hvis det er over ett år siden sist." },
-      { navn: "Utvidet konsultasjon", pris: "fra 910 kr", tekst: "For deg som har vært hos oss før og trenger en grundigere gjennomgang eller mer tid." },
+      { navn: "Utvidet konsultasjon", pris: "fra 910 kr", tekst: "For eksisterende pasienter som trenger en grundigere gjennomgang eller mer tid." },
       { navn: "Oppfølgende behandling", pris: "fra 600 kr", tekst: "Vanlig oppfølgingstime for deg som har vært hos oss det siste året, uten nåler eller andre tillegg." },
       { navn: "Oppfølgende behandling med nåler eller annet", bestill: "info", pris: "650 kr", tekst: "Når timen også inkluderer nålebehandling, kinesiotape eller lignende. Avtales på timen." },
     ],
@@ -235,7 +235,7 @@ const priserNye: Prisgruppe[] = [
     timer: [
       { navn: "Svimmelhetsundersøkelse", bestill: "marie-svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, krystallsyke eller balanseplager." },
       { navn: "Oppfølgende behandling – svimmelhet", bestill: "marie-kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
-      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "marie-kalender", pris: "960 kr", tekst: "Når svimmelheten trenger ekstra tid." },
+      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "marie-kalender", pris: "960 kr", tekst: "For eksisterende pasienter når svimmelheten trenger ekstra tid." },
     ],
   },
 ];
