@@ -185,7 +185,18 @@ export const andreMetoder: { navn: string; lenke?: string }[] = [
 ];
 
 // Samme priser som Marie-siden (fra 1. januar 2025). Hold dem like på begge sider.
-export const priser = [
+// Prisene byttes automatisk 1. januar 2027: sidene bygges på nytt den natten (planlagt oppgave),
+// og da plukkes de nye prisene opp. Etter nyttår kan de gamle prisene slettes.
+// bestill: (tom) = felles booking, "marie-svimmelhet"/"marie-kalender" = Maries kalender,
+// "ring" = «Ring for time», "info" = bare til informasjon (ingen knapp).
+export const nyePriserFra = new Date("2027-01-01T00:00:00+01:00");
+const nyePriser = new Date() >= nyePriserFra;
+
+type Time = { navn: string; pris: string; tekst: string; bestill?: string };
+type Prisgruppe = { gruppe: string; intro: string; timer: Time[] };
+
+// Priser til og med 31. desember 2026
+const priserGamle: Prisgruppe[] = [
   {
     gruppe: "Muskel- og leddplager",
     intro: "Gjelder alle kiropraktorene.",
@@ -206,6 +217,31 @@ export const priser = [
   },
 ];
 
+// Priser fra 1. januar 2027 (beskjed fra Marie 23. des. 2026). Samme priser som på Marie-siden.
+const priserNye: Prisgruppe[] = [
+  {
+    gruppe: "Muskel- og leddplager",
+    intro: "Gjelder alle kiropraktorene.",
+    timer: [
+      { navn: "Førstegangskonsultasjon", pris: "960 kr", tekst: "For nye pasienter, eller hvis det er over ett år siden sist." },
+      { navn: "Utvidet konsultasjon", pris: "fra 910 kr", tekst: "For deg som har vært hos oss før og trenger en grundigere gjennomgang eller mer tid." },
+      { navn: "Oppfølgende behandling", pris: "fra 600 kr", tekst: "Vanlig oppfølgingstime for deg som har vært hos oss det siste året, uten nåler eller andre tillegg." },
+      { navn: "Oppfølgende behandling med nåler eller annet", bestill: "info", pris: "650 kr", tekst: "Når timen også inkluderer nålebehandling, kinesiotape eller lignende. Avtales på timen." },
+    ],
+  },
+  {
+    gruppe: "Svimmelhet",
+    intro: "Bestilles hos Marie Hermansen. Undersøkelsen gjøres med VNG-briller.",
+    timer: [
+      { navn: "Svimmelhetsundersøkelse", bestill: "marie-svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, krystallsyke eller balanseplager." },
+      { navn: "Oppfølgende behandling – svimmelhet", bestill: "marie-kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
+      { navn: "Utvidet konsultasjon – svimmelhet", bestill: "marie-kalender", pris: "960 kr", tekst: "Når svimmelheten trenger ekstra tid." },
+    ],
+  },
+];
+
+export const priser = nyePriser ? priserNye : priserGamle;
+
 // Hent prisen for en timetype fra listen over, så den bare står ett sted.
 export function pris(navn: string): string {
   const time = priser.flatMap((g) => g.timer).find((t) => t.navn === navn);
@@ -213,11 +249,14 @@ export function pris(navn: string): string {
   return time.pris;
 }
 
-export const tilleggspriser = [
+const tilleggGamle = [
   { navn: "Ekstra nåler eller kinesiotape", pris: "45 kr" },
   { navn: "Attest eller epikrise", pris: "150 kr" },
   { navn: "Sykmelding", pris: "50 kr" },
 ];
+// Fra 2027 er nåler og tape med i prisen for oppfølging med nåler (650 kr)
+const tilleggNye = tilleggGamle.filter((t) => !t.navn.startsWith("Ekstra nåler"));
+export const tilleggspriser = nyePriser ? tilleggNye : tilleggGamle;
 
 export const navigasjon = [
   { navn: "Plager", lenke: "/behandlingsomrader/" },

@@ -34,7 +34,7 @@ const lenke = (b?: string) =>
                 </div>
                 <div class="pris__hoyre">
                   <span class="pris__belop">{p.pris}</span>
-                  {p.bestill === "ring" ? (
+                  {p.bestill === "info" ? null : p.bestill === "ring" ? (
                     <a class="btn btn--ghost" href={site.telefonLenke}>Ring for time</a>
                   ) : (
                     <a class="btn" href={lenke(p.bestill)}>Bestill</a>
