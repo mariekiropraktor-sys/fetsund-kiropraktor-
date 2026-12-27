@@ -73,7 +73,7 @@ Like viktig som å vite når man skal manipulere, er å vite når man ikke skal 
 
 Derfor undersøker vi alltid pasientene grundig før vi starter behandling. Dersom manipulasjon ikke er riktig behandling, velger vi andre teknikker eller henviser videre ved behov.
 
-![](/bilder/wp/sara_bannerbilde-640x420-1-1.webp)![](/bilder/wp/394010414_1678027619275305_7528138204979922281_n-1-300x300-1.webp)
+![Kiropraktor Sara Nordanger behandler en pasient](/bilder/wp/sara_bannerbilde-640x420-1-1.webp)
 
 ## Bruker vi manipulasjonsbehandling i kombinasjon med andre behandlingsformer?
 
