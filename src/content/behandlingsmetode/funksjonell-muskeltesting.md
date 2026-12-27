@@ -5,12 +5,14 @@ kortTekst: "Finner muskler som ikke samarbeider"
 ingress: "Smerter som stadig kommer tilbake kan skyldes muskler som ikke samarbeider. Muskeltesting hjelper oss å finne årsaken."
 beskrivelse: "Funksjonell muskeltesting finner muskulære ubalanser bak smerter som stadig kommer tilbake."
 rekkefolge: 6
+kiropraktor: "marie"
+ekspertTekst: "Marie har spesialkompetanse på funksjonell muskeltesting og bruker metoden mye, særlig hos pasienter som trener aktivt eller ikke har blitt bedre av tidligere behandling."
 bilde: "/bilder/wp/Neutral-Earthy-Sophisticated-Modern-Business-Gift-Certificate.webp"
 oppdatert: 2026-03-19
 ---
 
 **Har du smerter som stadig vender tilbake?**  
-Det kan skyldes at musklene dine ikke samarbeider optimalt, noe som gir muskulære ubalanser. Funksjonell muskeltesting er en metode innen idretts- og allmennkiropraktikk som avdekker og behandler slike ubalanser ved å vurdere muskelstyrke, bevegelighet og funksjon. Kiropraktor Marie Hermansen har solid erfaring med denne metoden og bruker den ofte på pasienter som trener aktivt eller ikke har oppnådd ønsket bedring med tidligere behandling.
+Det kan skyldes at musklene dine ikke samarbeider optimalt, noe som gir muskulære ubalanser. Funksjonell muskeltesting er en metode innen idretts- og allmennkiropraktikk som avdekker og behandler slike ubalanser ved å vurdere muskelstyrke, bevegelighet og funksjon. Kiropraktor Marie Hermansen har spesialkompetanse på funksjonell muskeltesting og bruker metoden ofte på pasienter som trener aktivt eller ikke har oppnådd ønsket bedring med tidligere behandling.
 
 ## Hva er funksjonell muskeltesting?
 

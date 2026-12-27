@@ -71,7 +71,7 @@ const smuleData = {
           <img class="sidekort__bilde" src={ekspert.bilde} alt="" width="88" height="88" />
           <p class="eyebrow">Spesialfelt hos</p>
           <h2 class="sidekort__tittel">{ekspert.navn}</h2>
-          <p class="muted">{ekspert.kort}</p>
+          <p class="muted">{d.ekspertTekst ?? ekspert.kort}</p>
           <a class="sidekort__lenke" href={ekspert.side}>Les mer om {ekspert.navn.split(" ")[0]} →</a>
         </aside>
       ) : (

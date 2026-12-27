@@ -33,6 +33,7 @@ const side = z.object({
   bilde: z.string().optional(),
   kortFortalt: z.array(z.string()).default([]),
   kiropraktor: z.enum(["marie", "sara"]).optional(), // hvem som har dette som spesialfelt
+  ekspertTekst: z.string().optional(), // egen tekst i spesialfelt-kortet (ellers kiropraktorens vanlige kort-tekst)
   rekkefolge: z.number().default(50),
   oppdatert: z.coerce.date().optional(),
   // Temaet eies av en annen nettside (f.eks. Marie-siden). Kortene lenker dit, det bygges
