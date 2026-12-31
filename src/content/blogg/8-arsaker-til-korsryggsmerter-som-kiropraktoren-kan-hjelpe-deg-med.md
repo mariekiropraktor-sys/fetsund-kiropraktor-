@@ -11,7 +11,7 @@ forfatter: marie
 
 Vår egen [Kiropraktor Marie Hermansen](https://fetsundkiropraktormarie.no/) har skrevet et lite blogginnlegg som har til hensikt å forklare litt "matnyttig" rundt ryggsmerter.
 
-Korsryggsmerter er noe kiropraktoren jobber mye med. Men er det bare muskulært? Sitter det bare i leddene? Eller er det bare noe du innbiller deg? Er det mange årsaker som kan gi smerter i korsryggen? Etter å ha lest dette blogginnlegget, blir du forhåpentligvis litt klokere på disse spørsmålene.
+[Korsryggsmerter](/behandlingsomrade/vondt-i-ryggen/) er noe kiropraktoren jobber mye med. Men er det bare muskulært? Sitter det bare i leddene? Eller er det bare noe du innbiller deg? Er det mange årsaker som kan gi smerter i korsryggen? Etter å ha lest dette blogginnlegget, blir du forhåpentligvis litt klokere på disse spørsmålene.
 
 Det skal sant sies at det kan være mange årsaker til at man får vondt i ryggen, men her har vi kun inkludert det vi kan hjelpe til med. Vil du vite hvordan undersøkelsen og behandlingen foregår hos oss, kan du lese om [kiropraktor ved ryggsmerter](/behandlingsomrade/vondt-i-ryggen/).
 
