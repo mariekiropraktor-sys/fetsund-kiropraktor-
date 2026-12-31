@@ -10,6 +10,12 @@ seoTittel: "Smerter under foten: 5 vanlige årsaker"
 
 **5 Vanlige årsaker til fotsmerter – og hvorfor bekkenet kan være nøkkelen til å bli kvitt smertene**
 
+## Vondt under foten
+
+Vondt under foten er en av de vanligste fotplagene. Smertene sitter ofte under hælen eller langs fotbuen, og kjennes gjerne mest de første skrittene om morgenen eller etter at du har stått eller gått lenge. Vanlige årsaker er irritasjon i bindevevsplaten under foten (plantar fasciitt), overbelastning, sko med lite støtte og en gangestil som belaster foten skjevt. Sitter smertene mellom tærne, kan det være en nerve som er irritert (Mortons nevrom). Har du vondt i foten på yttersiden, kan det være [cuboid syndrom](/cuboid-syndrom/).
+
+Under går jeg gjennom fem vanlige årsaker til vondt i foten. Du kan også lese mer om [fot- og ankelsmerter og behandling](/behandlingsomrade/fot-og-ankel-smerter/) hos oss.
+
 ## 1. Plantar fasciitt
 
 Plantar fasciitt er en betennelseslignende tilstand som påvirker bindevevsplaten (plantarfascia) under foten.  

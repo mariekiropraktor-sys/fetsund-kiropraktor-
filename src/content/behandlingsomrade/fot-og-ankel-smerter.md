@@ -36,6 +36,8 @@ Betennelse i plantar fascia, den tykke bindevevsligamentet som strekker seg lang
 
  Mortons neurom er en tilstand som oppstår når en nerve i foten blir irritert eller klemt mellom tærne, vanligvis mellom tredje og fjerde tå. Dette kan føre til brennende smerter, nummenhet eller følelse av en "klump" i foten.
 
+Har du vondt under foten, kan du lese mer om vanlige årsaker i innlegget [5 vanlige årsaker til fotsmerter](/5-vanlige-arsaker-til-fotsmerter/).
+
 Fot- og ankelsmerter kan være komplekse og skyldes ikke alltid problemer direkte i foten eller ankelen. Noen ganger kan smerter i foten være referert fra andre steder i kroppen. Her er en oversikt over mulige årsaker til refererte smerter til foten og behandlingsalternativer:
 
 ## Årsaker til refererte smerter til foten:
