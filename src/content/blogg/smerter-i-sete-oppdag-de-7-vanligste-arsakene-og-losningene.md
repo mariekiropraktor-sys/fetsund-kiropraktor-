@@ -19,6 +19,18 @@ Smerter i sete - Det kan det være mange årsaker til - Skrevet av Kiropraktor S
 
 Det finnes hjelp å få! Riktig diagnose for riktig behandling er viktig og her kan jeg som kiropraktor hjelpe deg.
 
+### Setemuskel smerter: overbelastning, strekk og betennelse
+
+Mange som har vondt i rumpa, kjenner det i selve setemuskelen. Setemusklene jobber hver gang du går, reiser deg, går i trapper eller løfter. De vanligste årsakene til smerter i setemuskelen er:
+
+-   **Overbelastning:** mer trening, løping eller bakkegåing enn musklene er vant til, eller lang tid i samme stilling. Muskelen blir øm og stram, og det kan danne seg ømme knuter (triggerpunkter, se lenger ned).
+-   **Strekk:** en rask spurt, en skli eller et brått løft kan gi en liten skade i muskelfibrene. Det kjennes ofte som et stikk i øyeblikket og ømhet etterpå.
+-   **Betennelse i sener og slimposer:** irritasjon der musklene fester seg ved hofta eller sittebeinet, for eksempel ved trochanterbursitt eller hamstrings senebetennelse, som er beskrevet under.
+
+Vondt i rumpa kan også komme fra korsryggen eller hofteleddet, selv om det kjennes som om det sitter i muskelen. Derfor er en grundig undersøkelse viktig før man vet hva som gir smertene.
+
+Kontakt lege hvis du får nummenhet i setet, skrittet eller beinet, kraftsvikt i beinet, feber, eller smerter som blir raskt verre.
+
 [![årsaker til smerter i sete](/bilder/wp/vondt-i-haleben-1918x1116-480x279-1.webp)](<http://årsaker til smerter i sete>)
 
 ### Årsaker til smerter i sete: [Halebeinssmerter](/behandlingsomrade/halebenssmerter/)
