@@ -28,6 +28,19 @@ Hofteleddsbøyeren består hovedsakelig av psoas major og iliacus, som fester se
 -   **Stress og pustemønstre**: Psoas er tett koblet til diafragma, pustemuskelen vår. Kronisk stress kan føre til økt spenning i psoas, noe som påvirker pustefunksjonen og kan gi symptomer som ubehag i magen.
 -   <figure><img class="wp-image-904" src="/bilder/wp/Iliopsoas-960x674-1.webp" alt="" width="702" height="493"><figcaption>Triggerpunkt fra hofteleddsbøyeren er merket med "x", dette betyr at om man trykker på disse punktene kan man reprodusere smerter som er opplevd i det røde feltet. Kilde: http://www.triggerpoints.net/sites/default/files/Iliopsoas.png</figcaption></figure>
 
+## Stram hofteleddsbøyer: symptomer og triggerpunkter
+
+Vanlige symptomer på en stram hofteleddsbøyer kan være:
+
+-   Stivhet eller stramhet foran i hoften og lysken, særlig når du reiser deg etter å ha sittet lenge.
+-   Verk i korsryggen når du står eller går lenge.
+-   Vanskelig å strekke hoften helt bakover, for eksempel når du tar lange skritt.
+-   Ubehag i lysken eller nederst i magen uten noen tydelig årsak.
+
+Et triggerpunkt er et ømt, stramt punkt i muskelen som kan gi smerte et annet sted enn der punktet sitter. Triggerpunkter i hofteleddsbøyeren gir ofte smerte langs korsryggen på samme side, og foran i lysken og øverst på låret. Muskelen ligger dypt, så den undersøkes gjerne med et rolig trykk på innsiden av bekkenet og ved lysken.
+
+Smerter foran i hoften og i lysken kan også komme fra selve hofteleddet. Les mer på siden om [hoftesmerter](/behandlingsomrade/hoftesmerter/).
+
 ## Hvordan løsne opp en stram hofteleddsbøyer?
 
 Heldigvis finnes det tiltak du kan gjøre for å motvirke spenninger og smerter:
@@ -38,6 +51,21 @@ Heldigvis finnes det tiltak du kan gjøre for å motvirke spenninger og smerter:
 -   [**Styrketrening**](/behandlingsmetode/ovelsesveiledning/): Å styrke kjernemuskulaturen, inkludert magemuskler og setemuskler, kan bidra til bedre stabilitet og redusere belastning på korsryggen.
 -   **Aktiv livsstil**: Unngå langvarig sitting og vær bevisst på holdningen din for å forhindre at hofteleddsbøyeren blir stram.
 -   **Avspenning og pusteteknikker**: Stressreduksjon gjennom pusteteknikker og avslapningsøvelser kan bidra til å dempe spenninger i både psoas og diafragma.
+
+## Betennelse i hofteleddsbøyeren: vanlige symptomer
+
+En stram hofteleddsbøyer er ikke det samme som en betennelse. Ved overbelastning kan senen eller slimposen (bursaen) foran hofteleddet bli irritert. Det kalles ofte betennelse i hofteleddsbøyeren, eller iliopsoas-tendinopati og iliopsoas-bursitt.
+
+Vanlige symptomer er:
+
+-   Smerter i lysken eller foran på hoften, av og til ned mot fremsiden av låret.
+-   Smerter når du løfter benet, for eksempel i trapper, når du går ut av bilen eller tar på deg sokker.
+-   Ubehag når hoften strekkes bakover, eller når du reiser deg etter å ha sittet lenge.
+-   For noen et klikk eller knepp foran i hoften når benet beveges.
+
+Plagene kommer ofte etter mer løping, sykling, fotball eller annen aktivitet med mange gjentatte hoftebøyninger enn kroppen er vant til. Smerter i lysken kan også ha andre årsaker, som hofteleddet selv eller brokk, så det er lurt å få det undersøkt hvis det ikke går over. Les mer om ulike årsaker på siden om [hoftesmerter](/behandlingsomrade/hoftesmerter/).
+
+**Kontakt lege** hvis du har feber, hvis hoften eller lysken er hoven, rød eller varm, hvis du ikke klarer å stå på benet, hvis smertene kom etter et fall, eller hvis du har sterke magesmerter.
 
 ## Når bør du oppsøke hjelp?
 
