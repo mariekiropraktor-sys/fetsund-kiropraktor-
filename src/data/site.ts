@@ -233,8 +233,8 @@ const priserNye: Prisgruppe[] = [
     gruppe: "Svimmelhet",
     intro: "Bestilles hos Marie Hermansen. Undersøkelsen gjøres med VNG-briller.",
     timer: [
-      { navn: "Svimmelhetsundersøkelse", bestill: "marie-svimmelhet", pris: "1 160 kr", tekst: "Grundig undersøkelse ved svimmelhet, krystallsyke eller balanseplager." },
-      { navn: "Oppfølgende behandling – svimmelhet", bestill: "marie-kalender", pris: "650 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
+      { navn: "Svimmelhetsundersøkelse", bestill: "marie-svimmelhet", pris: "1 200 kr", tekst: "Grundig undersøkelse ved svimmelhet, krystallsyke eller balanseplager." },
+      { navn: "Oppfølgende behandling – svimmelhet", bestill: "marie-kalender", pris: "670 kr", tekst: "Oppfølging etter svimmelhetsundersøkelse. 20 minutter." },
       { navn: "Utvidet konsultasjon – svimmelhet", bestill: "marie-kalender", pris: "960 kr", tekst: "For eksisterende pasienter når svimmelheten trenger ekstra tid." },
     ],
   },
